@@ -1,0 +1,18 @@
+Prótesis biónica El Medallo V1.0 (Mayo de 2019)
+
+> Este trabajo está bajo la licencia Creative Commons Attribution 4.0 International License. Para obtener más información, consulta el final de la página.
+
+_El Medallo_ es la prótesis biónica de código abierto más barata del mundo, creada en eNABLE Medellín, el diseño mecánico del dispositivo es una variante del [Brazo Kwawu (hecho por Jacquin Buchanan)](http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product). Puedes ver la historia de su creación en [youtube](https://www.youtube.com/watch?v=TpkXdN15b6Q).
+
+<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Rendering-BP.png" width="700" align="middle"> 
+
+Nuestras características de diseño constan de 2 diferentes agarre, un agarre de pinza y un agarre de fuerza, cada una activada por un señales de un sensor EMG provenientes de 2 contracciones únicas de músculos. Estos 2 agarres son logrados alternando los tiempos de movimiento de 2 servomotores para controlar los dedos.
+
+La construcción de esta prótesis se ve complicada en una primera instancia, sin embargo acá brindamos una guía paso a paso, cualquiera con experiencia en electrónica básica e impresión 3D puede hacerlo por sí mismo. El tiempo estimado de fabricación de principio a fin es de aproximadamente 80 horas. Si estás creando un ajuste personalizado de inserción, agrega otras 10 horas a la fabricación; esto puede tomar más tiempo si no estás familiarizado con fusion 360. Este estimado incluye la preparación de archivos, abastecimiento de las piezas, soldadura del circuito, calibración de los sensores EMG con el beneficiario y el ensamble. Este tiempo puede ser machos si necesitas alterar la prótesis para algún beneficiario en particular o si la prótesis no encaja en un primer intento.
+
+Antes de empezar por favor lee cada uno de los articulo a continuación para entender el proceso completo de la fabricación del brazo biónico.
+
+> Disclaimer: Esta prótesis sigue estando en desarrollo y tanto el dispositivo como la documentación está sujeta a cambios. No recomendamos esta prótesis a beneficiarios que pueden recibir y usar una prótesis mecánica tal como el Kwawu Arm sin modificaciones. El ajuste final de la prótesis y el entrenamiento del paciente debe ser completado por medio de una experiencia individual en prótesis médicas.
+
+1. Preparación
+    1. [Parts List](v1-Parts-List) 
