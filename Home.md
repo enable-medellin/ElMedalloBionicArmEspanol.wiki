@@ -15,4 +15,4 @@ Antes de empezar por favor lee cada uno de los articulo a continuación para ent
 > Disclaimer: Esta prótesis sigue estando en desarrollo y tanto el dispositivo como la documentación está sujeta a cambios. No recomendamos esta prótesis a beneficiarios que pueden recibir y usar una prótesis mecánica tal como el Kwawu Arm sin modificaciones. El ajuste final de la prótesis y el entrenamiento del paciente debe ser completado por medio de una experiencia individual en prótesis médicas.
 
 1. Preparación
-    1. [Parts List](v1-Parts-List) 
+    1. [Lista de partes](Lista-de-partes-V1) 
