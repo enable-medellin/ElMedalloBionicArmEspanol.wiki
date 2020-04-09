@@ -22,4 +22,11 @@ Antes de empezar por favor lee cada uno de los articulo a continuación para ent
 1. Fabricación
     1. [Impresión](https://github.com/enable-medellin/RoboticArmV2Espanol/wiki/Impresion)
     1. [Circuito](Circuito-V1)
+    1. [Calibración del EMG](Calibración-de-EMG-V1)
+    1. [Carga del código](https://github.com/enable-medellin/RoboticArmV2Espanol/wiki/Carga-del-c%C3%B3digo)
+1. Ensamble
+    1. [Ensamble del Kwawu Arm](https://github.com/enable-medellin/RoboticArmV2Espanol/wiki/Ensamble-del-Kwawu-Arm)
+    1. [Ensamble de componentes mecatrónicos](Ensamble-de-componentes-mecatrónicos-V1)
+1. Guía de usuario
+    1. [Guía de usuario](https://github.com/enable-medellin/RoboticArmV2Espanol/wiki/Guia-de-usuario-Robotic-Arm-V2)
 
