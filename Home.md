@@ -43,3 +43,13 @@ Antes de empezar por favor lee cada uno de los articulo a continuación para ent
 - Elena Guss Tarazona: Trabajo CAD y montaje
 - Natasha Pentin: Administración
 
+> Este trabajo está bajo la licencia Creative Commons Attribution 4.0 International License. Para ver una copia de esta licencia, visite https://creativecommons.org/licenses/by/4.0/ o envíe una carta a Creative Commons, PO Box 1866, Mountain View, CA 94042, EE. UU.
+
+> En lenguaje simple puedes:
+> - Compartir: copie y redistribuya el material en cualquier medio o formato.
+> - Adaptar - mezclar, transformar y construir sobre el material para cualquier propósito, incluso comercialmente.
+
+> Bajo los siguientes términos:
+> - Atribución - Debe otorgar el crédito apropiado, proporcionar un enlace a la licencia e indicar si los cambios fueron hechos. Puede hacerlo de cualquier manera razonable, pero de ninguna manera que sugiera que el licenciante respalda
+usted o de su uso.
+> - Sin restricciones adicionales - No puede aplicar términos legales o medidas tecnológicas que restrinjan legalmente a otros de hacer cualquier cosa que permita la licencia
