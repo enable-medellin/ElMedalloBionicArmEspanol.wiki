@@ -28,7 +28,7 @@ Antes de empezar por favor lee cada uno de los articulo a continuación para ent
     1. [Ensamble del Kwawu Arm](https://github.com/enable-medellin/RoboticArmV2Espanol/wiki/Ensamble-del-Kwawu-Arm)
     1. [Ensamble de componentes mecatrónicos](Ensamble-de-componentes-mecatrónicos-V1)
 1. Guía de usuario
-    1. [Guía de usuario](https://github.com/enable-medellin/RoboticArmV2Espanol/wiki/Guia-de-usuario-Robotic-Arm-V1)
+    1. [Guía de usuario](https://github.com/enable-medellin/RoboticArmV2Espanol/wiki/Guia-de-usuario-Robotic-Arm-V2)
 
 **Las personas que ayudaron a dar vida a este proyecto, sin ningún orden en particular:**
 
