@@ -28,5 +28,18 @@ Antes de empezar por favor lee cada uno de los articulo a continuación para ent
     1. [Ensamble del Kwawu Arm](https://github.com/enable-medellin/RoboticArmV2Espanol/wiki/Ensamble-del-Kwawu-Arm)
     1. [Ensamble de componentes mecatrónicos](Ensamble-de-componentes-mecatrónicos-V1)
 1. Guía de usuario
-    1. [Guía de usuario](https://github.com/enable-medellin/RoboticArmV2Espanol/wiki/Guia-de-usuario-Robotic-Arm-V2)
+    1. [Guía de usuario](https://github.com/enable-medellin/RoboticArmV2Espanol/wiki/Guia-de-usuario-Robotic-Arm-
+
+Las personas que ayudaron a dar vida a este proyecto, sin ningún orden en particular:
+
+Mark Walbran: Electrónica y programación, gestión de proyectos
+Mohith Mothukuri: Diseño de socket, electrónica
+Oliver Vogel-Reed: Modificaciones del brazo Kwawu, integración del sistema
+Brynmor Davis: Sensor de investigación y desarrollo del protocolo EMG para beneficiarios
+Ben Complin: Protocolo de calibración EMG y depuración de algoritmos
+Esteban Rojas: Asistente de impresión 3D
+Adam Armfield: Director de eNABLE Medellin
+Vincent Nguyen: Diseño del socket
+Elena Guss Tarazona: Trabajo CAD y montaje
+Natasha Pentin: Administración
 
