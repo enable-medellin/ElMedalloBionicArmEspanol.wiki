@@ -4,7 +4,7 @@ Este capítulo cubre la calibración EMG sensor-beneficiario. La calibración ti
 ## Revisión general del código
 Este diagrama de flujo describe el flujo del algoritmo de detección para un sensor (escrito por Bryn Davies), sin embargo, el código EMG que se cargará (editado por Mark Wallbran y Ben Complin) para la detección EMG contiene el mismo flujo para dos sensores.
 
-![flow diagram detection algorithm](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/flow%20diagram%20of%20algo.jpg)
+![flow diagram detection algorithm](https://github.com/enable-medellin/RoboticArmV2/blob/master/wiki_images/Untitled%20Diagram.jpg)
 
 A continuación hay un diagrama de flujo del código de calibración del sensor-beneficiario en Octave, mostrando el proceso para un sensor, sin embargo, el código completo de calibración es para dos sensores que siguen el mismo flujo.
 
