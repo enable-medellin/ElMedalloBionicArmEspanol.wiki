@@ -8,7 +8,7 @@ Este diagrama de flujo describe el flujo del algoritmo de detección para un sen
 
 A continuación hay un diagrama de flujo del código de calibración del sensor-beneficiario en Octave, mostrando el proceso para un sensor, sin embargo, el código completo de calibración es para dos sensores que siguen el mismo flujo.
 
-![Flow diagram of calibration code](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/flow%20diagram%20for%20calibration%20cod.jpg)
+![Flow diagram of calibration code](https://github.com/enable-medellin/RoboticArmV2/blob/master/wiki_images/Untitled%20Diagram%20(1).jpg)
 
 # Preparación
 _A realizar antes de la llegada del beneficiario_
