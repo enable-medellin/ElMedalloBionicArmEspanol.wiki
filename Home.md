@@ -16,7 +16,7 @@ Antes de empezar por favor lee cada uno de los articulo a continuación para ent
 
 1. Preparación
     1. [Lista de partes](Lista-de-partes-V1) 
-    1. [Recolección de información de beneficiario](https://github.com/enable-medellin/RoboticArmV2Espanol/wiki/Recoleccion-de-informaci%C3%B3n-de-beneficiario)
+    1. [Recolección de información de beneficiario](https://github.com/enable-medellin/RoboticArmV2Espanol/wiki/Recolecci%C3%B3n-de-informaci%C3%B3n-de-beneficiario)
     1. [Preparación de archivos](Preparación-de-archivos-V1)
     1. [Inserción ajustada a la forma](https://github.com/enable-medellin/RoboticArmV2Espanol/wiki/Inserci%C3%B3n-ajustada-a-la-forma)
 1. Fabricación
