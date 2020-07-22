@@ -2,7 +2,7 @@ Prótesis biónica El Medallo V1.0 (Mayo de 2019)
 
 > Este trabajo está bajo la licencia Creative Commons Attribution 4.0 International License. Para obtener más información, consulta el final de la página.
 
-_El Medallo_ es la prótesis biónica de código abierto más barata del mundo, creada en eNABLE Medellín, el diseño mecánico del dispositivo es una variante del [Brazo Kwawu (hecho por Jacquin Buchanan)](http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product). Puedes ver la historia de su creación en [youtube](https://www.youtube.com/watch?v=TpkXdN15b6Q).
+_El Medallo_ es la prótesis biónica de código abierto más barata del mundo, creada en eNABLE Medellín ahora llamado Humanos3D, el diseño mecánico del dispositivo es una variante del [Brazo Kwawu (hecho por Jacquin Buchanan)](http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product). Puedes ver la historia de su creación en [youtube](https://www.youtube.com/watch?v=TpkXdN15b6Q).
 
 <img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Rendering-BP.png" width="700" align="middle"> 
 
